@@ -1,0 +1,27 @@
+@use 'varibles' as ;
+
+.profile-card {
+    background-color: $cardbg; 
+    color: $Card-text;
+    padding: 1rem;
+    border-radius: 10px; 
+    text-align: cnter; 
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+}
+
+.profile-card img {
+    width: 100px;
+    height: 100px
+    border-radius: 50%;
+    margin-bottom: 1rem; 
+}
+
+.profile-card h2 {
+    margin: 0.5rem 0; 
+    font-size: 1.2rem;
+}
+
+.profile-card p {
+    fontsize: 0.9rem; 
+}
